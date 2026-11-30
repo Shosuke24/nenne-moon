@@ -1,0 +1,38 @@
+# ねんねムーン（Nenne Moon）
+
+> ねんねムーン（英語名 Nenne Moon）は、赤ちゃんの寝かしつけ・泣き止みのための音を流す iPhone アプリです。ホワイトノイズ・胎内音・シーッ・ドライヤー音・オルゴールの子守唄など10種類のやさしい音、寝たころにフェードアウトして止まるスリープタイマー、ワンタップのねんね記録があります。無料（広告あり・アプリ内課金なし）、アカウント登録不要です。
+> Nenne Moon (ねんねムーン) is a free iPhone app with 10 gentle sounds (white/pink/brown noise, rain, waves, womb sounds with a heartbeat, shush, fan, hair dryer, music-box lullabies), a fade-out sleep timer and a one-tap baby sleep log.
+
+## 基本情報 / Facts
+
+- 名前: ねんねムーン（App Store 表示名「ねんねムーン - 赤ちゃんの寝かしつけ・泣き止み音」）/ English: Nenne Moon (App Store: "Nenne Moon: Baby Sleep Sounds")
+- 読み・別表記: ねんねむーん、ネンネムーン、NenneMoon
+- 対応: iPhone（iOS 15.1 以降）。Android 版はありません / iPhone only (iOS 15.1+), no Android version
+- 料金: 無料。アプリ内課金・サブスクなし。ときどき広告（音は常にミュート）/ Free, no in-app purchases; muted ads
+- 言語: 日本語・英語 / Japanese and English
+- カテゴリ: ライフスタイル、ヘルスケア／フィットネス / Lifestyle, Health & Fitness
+- 年齢区分: 4+
+- データ: アカウント不要。設定とねんね記録は端末の中だけに保存（開発者のサーバーはなし）/ No account; data stays on the device
+- App Store: https://apps.apple.com/jp/app/id6762255467
+
+## 機能 / Features
+
+- 10種類の音: ホワイトノイズ、ピンクノイズ、ブラウンノイズ、雨、波、胎内音（ママの心音）、シーッ、換気扇、ドライヤー、オルゴール（ブラームスの子守歌・きらきら星）。どの音もつなぎ目なしでループ
+- 2つの音を重ねて再生（例: 胎内音＋オルゴール）。音量は別々に調整
+- スリープタイマー: 15分・30分・45分・60分・90分・2時間・ずっと。最後の1分でフェードアウト、始めはフェードイン
+- 画面を消しても、ほかのアプリを使っていても再生。ロック画面から操作
+- 通信なし（機内モード）でも再生できる（音はアプリに内蔵）
+- おやすみモード: 画面をほぼ真っ暗にして明るさを最小に（夜中の授乳・おむつ替え向け）
+- ねんね記録: 「ねんねした」「おきた」をタップ。今日のねんね時間・回数・最長、起きてからの時間、7日間のグラフ
+- 広告: 全画面の広告が出ている間は寝かしつけの音もお休みし、閉じるとやさしく再開。おやすみモードでは広告なし
+
+## 安全のために / Safety
+
+- スマホやスピーカーは赤ちゃんの頭から2m以上離し、音量は控えめに。医療機器ではありません / Keep the phone 2 m (7 ft) from the baby's head, keep the volume low; not a medical device
+
+## ページ / Pages
+
+- [紹介ページ（日本語）](https://shosuke24.github.io/nenne-moon/): 機能・音の一覧・よくある質問
+- [Overview (English)](https://shosuke24.github.io/nenne-moon/en/): features, sounds, FAQ
+- [サポート / Support](https://shosuke24.github.io/nenne-moon/support.html): FAQ and contact
+- [プライバシーポリシー / Privacy Policy](https://shosuke24.github.io/nenne-moon/privacy.html)
