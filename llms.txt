@@ -32,7 +32,7 @@
 
 ## ページ / Pages
 
-- [紹介ページ（日本語）](https://shosuke24.github.io/nenne-moon/): 機能・音の一覧・よくある質問
-- [Overview (English)](https://shosuke24.github.io/nenne-moon/en/): features, sounds, FAQ
-- [サポート / Support](https://shosuke24.github.io/nenne-moon/support.html): FAQ and contact
-- [プライバシーポリシー / Privacy Policy](https://shosuke24.github.io/nenne-moon/privacy.html)
+- [紹介ページ（日本語）](https://nenne-moon.kitto.company/): 機能・音の一覧・よくある質問
+- [Overview (English)](https://nenne-moon.kitto.company/en/): features, sounds, FAQ
+- [サポート / Support](https://nenne-moon.kitto.company/support.html): FAQ and contact
+- [プライバシーポリシー / Privacy Policy](https://nenne-moon.kitto.company/privacy.html)
